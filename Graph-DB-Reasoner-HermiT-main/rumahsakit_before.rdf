@@ -1,0 +1,214 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11/"
+     xml:base="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:untitled-ontology-11="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#meminum -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#meminum">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Pasien"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Obat"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#menangani -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#menangani">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Dokter"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Pasien"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#mengidap -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#mengidap">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Pasien"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Penyakit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#meresepkan -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#meresepkan">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Dokter"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Obat"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Analgesik -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Analgesik">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Obat"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Antibiotik"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Antibiotik -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Antibiotik">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Obat"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Dokter -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Dokter">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Person"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Pasien"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Obat -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Obat">
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Penyakit"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Pasien -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Pasien">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Penyakit -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Penyakit">
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Person -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Person"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Amoxicillin -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Amoxicillin">
+        <rdf:type rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Antibiotik"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Demam -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Demam">
+        <rdf:type rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Penyakit"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#DrAnisa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#DrAnisa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Dokter"/>
+        <untitled-ontology-11:menangani rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#PasienSari"/>
+        <untitled-ontology-11:meresepkan rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Paracetamol"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#DrBudi -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#DrBudi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Dokter"/>
+        <untitled-ontology-11:menangani rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#PasienAli"/>
+        <untitled-ontology-11:meresepkan rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Amoxicillin"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Flu -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Flu">
+        <rdf:type rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Penyakit"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Paracetamol -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Paracetamol">
+        <rdf:type rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Analgesik"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#PasienAli -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#PasienAli">
+        <rdf:type rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Pasien"/>
+        <untitled-ontology-11:meminum rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Amoxicillin"/>
+        <untitled-ontology-11:mengidap rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Demam"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#PasienSari -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#PasienSari">
+        <rdf:type rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Pasien"/>
+        <untitled-ontology-11:meminum rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Paracetamol"/>
+        <untitled-ontology-11:mengidap rdf:resource="http://www.semanticweb.org/virlinasyilaputri/ontologies/2026/4/untitled-ontology-11#Flu"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
